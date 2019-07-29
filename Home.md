@@ -28,26 +28,6 @@ CONTROLLER: Accepts input and converts it to commands for the model or view.
 
 
 
-AUDIT COMPARISION:
-
-The audit was performed using Developer Tools in Google Chrome browser on a Mac OS machine.
-
-The table bellows shows the results of comparison between two our application (todos-app) and Todolistme.
-Why I did this comparison? Comparing the results helps to optimaze the beter solution and helps by choosing the best method to create in the future similar application. Also allows us to see if we can do something to make our application faster.
-
-
-Todos-app
-Todolistme
-Loading time
-30.3ms
-84.7ms
-Transferred
-45.2kb
-128kb
-JS memory heap
-2.5MB – 3.7MB
-11.0MB – 25.5MB
-
 
 
 
