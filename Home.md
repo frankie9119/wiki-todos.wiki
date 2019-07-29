@@ -27,21 +27,6 @@ CONTROLLER: Accepts input and converts it to commands for the model or view.
 
 
 
-AUDIT COMPETITOR’S APP:
-
-Loading:
-
-
-
-Files loaded:
-
-
-
-
-Adding todos:
-
-
-
 
 AUDIT COMPARISION:
 
