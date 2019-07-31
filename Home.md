@@ -1,37 +1,21 @@
-INTRODUCTION:
+**INTRODUCTION:**
 
 The TO-DO app is an application that helps people to manage tasks. It can simplify the file of everyone, from professionals to private users.
 The user can add new tasks to the list, when the task is done it can be marked as completed or deleted.
 The app is very easy to use and has a minimalistic design.
 
-ARCHITECTUAL AND DESIGN:
+**ARCHITECTUAL AND DESIGN:**
 
 This app has been created by using the Model-View-Controller (MVC): an architectural design pattern that separated three main functionalities: Model, View and Controller.
 MVC has been used here to add dynamical functionality, the user can add new task without reloading the page like Single Page Application (SPA).
 
-MODEL: is the central component of the pattern. It is the application's dynamic data structure, independent of the user interface. It directly manages the data, logic and rules of the application.
+**MODEL:** is the central component of the pattern. It is the application's dynamic data structure, independent of the user interface. It directly manages the data, logic and rules of the application.
 
-VIEW: Any representation of information such as a chart, diagram or table. It displays, manages the user interaction with the application, manipulates DOM structure and represents its functionality.
+**VIEW:** Any representation of information such as a chart, diagram or table. It displays, manages the user interaction with the application, manipulates DOM structure and represents its functionality.
  
-CONTROLLER: Accepts input and converts it to commands for the model or view.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**CONTROLLER:** Accepts input and converts it to commands for the model or view.
 
 ***
+
+
 
