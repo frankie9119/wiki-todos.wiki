@@ -1,4 +1,4 @@
-**INTRODUCTION:**
+# **INTRODUCTION:**
 
 The TO-DO app is an application that helps people to manage tasks. It can simplify the file of everyone, from professionals to private users.
 The user can add new tasks to the list, when the task is done it can be marked as completed or deleted.
